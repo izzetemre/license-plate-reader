@@ -1,0 +1,135 @@
+{
+  "formatVersion": 2,
+  "id": "themachine.license-plate",
+  "name": "License plate reader",
+  "version": "0.1.0",
+  "publisher": "TheMachine",
+  "type": "image",
+  "model": {
+    "file": "model.tflite",
+    "sha256": "b3c864d516ae91d98c9a8b5a6e71207efea54ad24932fd2a5eb288cf14dd0812",
+    "sizeBytes": 9099616
+  },
+  "input": {
+    "width": 320,
+    "height": 320,
+    "colorOrder": "RGB",
+    "dataType": "uint8"
+  },
+  "output": {
+    "type": "boxes",
+    "boxesTensor": 0,
+    "classesTensor": 1,
+    "scoresTensor": 2,
+    "countTensor": 3
+  },
+  "classes": [
+    "License plate"
+  ],
+  "crop": {
+    "plugin": "themachine.builtin",
+    "classes": [
+      "Car",
+      "Bus",
+      "Truck"
+    ]
+  },
+  "reader": {
+    "class": 0,
+    "model": {
+      "file": "reader.tflite",
+      "sha256": "109e10ec033f5909c76ec5f7c78059a310395b894504f2588b7ff729f551dc6f",
+      "sizeBytes": 1034288
+    },
+    "input": {
+      "width": 128,
+      "height": 64,
+      "colorOrder": "RGB",
+      "dataType": "uint8"
+    },
+    "output": {
+      "textTensor": 1,
+      "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ_",
+      "padding": "_",
+      "countryTensor": 0,
+      "countries": [
+        "Albania",
+        "Andorra",
+        "Argentina",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahrain",
+        "Belarus",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Brazil",
+        "Bulgaria",
+        "Cambodia",
+        "Canada",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Georgia",
+        "Germany",
+        "Gibraltar",
+        "Greece",
+        "Guernsey",
+        "Hungary",
+        "Iceland",
+        "Indonesia",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Latvia",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Malaysia",
+        "Malta",
+        "Mexico",
+        "Moldova",
+        "Monaco",
+        "Montenegro",
+        "Netherlands",
+        "New Zealand",
+        "North Macedonia",
+        "Norway",
+        "Poland",
+        "Portugal",
+        "Qatar",
+        "Romania",
+        "San Marino",
+        "Serbia",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Thailand",
+        "Turkey",
+        "United States",
+        "Ukraine",
+        "United Kingdom",
+        "Vietnam",
+        ""
+      ]
+    }
+  },
+  "recommendedSettings": {
+    "confidenceThreshold": 0.4,
+    "consecutiveFrames": 2,
+    "cooldownSeconds": 60
+  },
+  "licenses": {
+    "code": "BSD-3-Clause (detector), MIT (reader)",
+    "weights": "Apache-2.0 (detector), MIT (reader)",
+    "trainingData": "Not distributed"
+  }
+}
