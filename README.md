@@ -21,7 +21,7 @@ The app shows what the plugin detects, its size and license before it downloads 
 | File | Size | |
 |---|---|---|
 | `plugin.json` | | Plugin manifest |
-| `model.tflite` | 9.1 MB | SHA-256 `b3c864d516ae91d9…` |
+| `model.tflite` | 10.5 MB | SHA-256 `96af89fcc6b70cf1…` |
 | `reader.tflite` | 1.0 MB | SHA-256 `109e10ec033f5909…` |
 
 ## Notes
@@ -29,7 +29,8 @@ The app shows what the plugin detects, its size and license before it downloads 
 - Preview release. It has not been tested for long periods on real devices; accuracy on your camera may differ.
 - Needs an app version that supports plugin format 2 (crop and reader).
 - License plates can be personal data in many countries. Follow the rules where you use it.
+- The plate finder is an Ultralytics YOLO model, licensed under AGPL-3.0. The plate reader is MIT licensed.
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+AGPL-3.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

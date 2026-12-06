@@ -2,13 +2,13 @@
   "formatVersion": 2,
   "id": "themachine.license-plate",
   "name": "License plate reader",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "TheMachine",
   "type": "image",
   "model": {
     "file": "model.tflite",
-    "sha256": "b3c864d516ae91d98c9a8b5a6e71207efea54ad24932fd2a5eb288cf14dd0812",
-    "sizeBytes": 9099616
+    "sha256": "96af89fcc6b70cf1d16e1ccf4c85a2a3e9b219230356ee6b63b4d697bf052e2a",
+    "sizeBytes": 10523456
   },
   "input": {
     "width": 320,
@@ -123,13 +123,13 @@
     }
   },
   "recommendedSettings": {
-    "confidenceThreshold": 0.4,
+    "confidenceThreshold": 0.5,
     "consecutiveFrames": 2,
     "cooldownSeconds": 60
   },
   "licenses": {
-    "code": "BSD-3-Clause (detector), MIT (reader)",
-    "weights": "Apache-2.0 (detector), MIT (reader)",
+    "code": "AGPL-3.0",
+    "weights": "AGPL-3.0 (finder), MIT (reader)",
     "trainingData": "Not distributed"
   }
 }
